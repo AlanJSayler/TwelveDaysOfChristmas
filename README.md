@@ -16,9 +16,10 @@ python -m pip install -r requirements.txt
 
 ```bash
 python scripts/01_christmas_pascal.py
+python scripts/03_christmas_tetrahedral.py
 ```
 
-This generates the four-interpretation table, Pascal's triangle, and a CSV of the underlying gift counts in `figures/`. The defaults are twelve days and degrees zero through six.
+The first script generates the four-interpretation table, Pascal's triangle, and a CSV of the underlying gift counts in `figures/`. The defaults are twelve days and degrees zero through six. The third script generates the tetrahedral layers diagram in the same directory, also defaulting to twelve days.
 
 To vary the number of days and degrees, for example:
 
@@ -26,7 +27,7 @@ To vary the number of days and degrees, for example:
 python scripts/01_christmas_pascal.py --days 20 --max-degree 8 --output-dir figures/n20_k8
 ```
 
-Use `--format svg` or `--format pdf` for scalable figures.
+Use `--format svg` or `--format pdf` for scalable figures. To vary the tetrahedral diagram, use `python scripts/03_christmas_tetrahedral.py --days 15`.
 
 ## Generate generalized lyrics
 
